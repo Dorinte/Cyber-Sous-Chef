@@ -1,5 +1,13 @@
 # Cyber Sous Chef
 
+## Releases
+
+GitHub Actions builds each branch push. A successful push to `main` publishes all three archives together on the [Releases page](https://github.com/waffle22562256/CyberSousChef/releases). Extract the whole archive so the Qt libraries stay with the app.
+
+- Windows (x64): run `bin/CyberSousChef.exe`.
+- macOS (Apple silicon): open `CyberSousChef.app`.
+- Linux (x64, built on Ubuntu 24.04): run `bin/CyberSousChef`.
+
 ## Building
 
 ### VS Code (Windows and macOS)
