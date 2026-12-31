@@ -20,12 +20,14 @@ If you'd rather run from the repo itself, clone or download it and launch `/bin/
 
 ## Available Tools (48)
 
-- **Networking**
-- **Data Format**
-- **Encryption / Encoding**
-- **Arithmetic / Logic**
-- **Hashing & Other**
+- **Networking (10):** `CIDRCalculator`, `ConvertIPFormat`, `DefangIPAddress`, `DefangURL`, `FangURL`, `GroupIPAddresses`, `ParseEthernetFrame`, `ParseIPv4Header`, `ParseTCP`, `ParseUDP`
+- **Data Format (13):** `ConvertLeetSpeak`, `ExtractEmailAddresses`, `FromBaseX`, `FromBinary`, `FromHex`, `FromMorseCode`, `ToBaseX`, `ToBinary`, `ToHex`, `ToMorseCode`, `URLDecode`, `URLEncode`, `Wrap`
+- **Encryption / Encoding (12):** `AESDecrypt`, `AESEncrypt`, `AffineCipherDecode`, `AffineCipherEncode`, `AtbashCipher`, `CaesarShift`, `RailFenceCipherDecode`, `RailFenceCipherEncode`, `SubstitutionCypher`, `VigenereDecode`, `VigenereEncode`, `XOR`
+- **Arithmetic / Logic (9):** `Divide`, `Mean`, `Median`, `Mode`, `Modulo`, `Multiply`, `StandardDeviation`, `Subtract`, `Sum`
+- **Hashing / Other (4):** `CRC32`, `Numberwang`, `ShannonEntropy`, `StandardHash (includes MD5, SHA1, SHA256, SHA384, and SHA512)`
 
 ## Built By
 
 Created as a 6-person team project in C++. Contributions and bug reports are welcome via GitHub Issues.
+
+*Note: This repository was copied from a private repo built in collaboration with [@hc20k](https://github.com/hc20k), [@tyty0817](https://github.com/tyty0817), [@slimedawg241](https://github.com/slimedawg241), and [@Kombustionman](https://github.com/Kombustionman).*
