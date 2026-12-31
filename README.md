@@ -1,38 +1,31 @@
-# Cyber Sous Chef
+# Cyber Sous-Chef
 
-## Releases
+A fast, native C++ desktop recreation of CyberChef with **48 built-in tools** for networking, data formatting, encoding, encryption, arithmetic/logic, and hashing. Built for chaining operations offline with zero browser overhead.
 
-GitHub Actions builds each branch push. A successful push to `main` publishes all three archives together on the [Releases page](https://github.com/waffle22562256/CyberSousChef/releases). Extract the whole archive so the Qt libraries stay with the app.
+## Features
 
-- Windows (x64): run `bin/CyberSousChef.exe`.
-- macOS (Apple silicon): open `CyberSousChef.app`.
-- Linux (x64, built on Ubuntu 24.04): run `bin/CyberSousChef`.
+- **48 built-in operations** organized across CyberChef-style expandable categories (Networking, Data Format, Encryption / Encoding, Arithmetic / Logic, and Hashing & Other)
+- **Chained operation recipes** so you can pipe data through multiple transforms in sequence
+- **Cross-platform builds** compiled for **Windows**, **macOS**, and **Linux**
+- **Native C++ desktop app** with fast startup and offline execution
 
-## Building
+## Getting Started
 
-### VS Code (Windows and macOS)
+Download the compiled build for your OS from the **[Releases](https://github.com/Dorinte/Cyber-Sous-Chef/releases)** page (no need to clone the repository):
 
-- **Build:** `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS) runs the `build operation` task.
-- **Run / clean:** `Terminal > Run Task...` → `run operation` or `clean operation`.
-- **Debug:** `F5` and pick the Windows (MSVC) or macOS (LLDB) configuration. It builds an unoptimized copy into `build/debug/` first.
-- **Build:** `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS) runs the default `build Qt UI` task.
-- **Run / clean:** `Terminal > Run Task...` → `run Qt UI` or `clean Qt UI`.
-- **Debug:** `F5` and pick `Debug Qt UI (Windows, MSVC)` or `Debug Qt UI (macOS, LLDB)`. The `debug build Qt UI` task builds and deploys the Debug application first.
+- **Windows:** Extract the download and run `/bin/CyberSousChef.exe`.
+- **macOS & Linux:** Download the matching OS build, extract it, mark the binary executable if needed (`chmod +x <binary>`), and run it directly.
 
-### Windows
+If you'd rather run from the repo itself, clone or download it and launch `/bin/CyberSousChef.exe` on Windows.
 
-```bat
-scripts\build_win.bat           :: compile
-scripts\build_win.bat --run     :: compile and run
-scripts\build_win.bat --debug   :: unoptimized build with debug info into build\debug\
-scripts\build_win.bat --clean   :: remove build output
-```
+## Available Tools (48)
 
-### macOS
+- **Networking**
+- **Data Format**
+- **Encryption / Encoding**
+- **Arithmetic / Logic**
+- **Hashing & Other**
 
-```sh
-scripts/build_operation.sh           # compile
-scripts/build_operation.sh --run     # compile and run
-scripts/build_operation.sh --debug   # unoptimized build with debug info into build/debug/
-scripts/build_operation.sh --clean   # remove the binary
-```
+## Built By
+
+Created as a 6-person team project in C++. Contributions and bug reports are welcome via GitHub Issues.
